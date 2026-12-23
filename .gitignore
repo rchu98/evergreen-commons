@@ -1,0 +1,6 @@
+# Private: never upload
+private-homes/
+# Generated on this computer
+preview/
+site/
+.DS_Store
