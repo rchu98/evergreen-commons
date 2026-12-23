@@ -1,0 +1,36 @@
+/* Only for the private home pages. Colors and shared styles come from site.css. */
+.page-private h1 { font-size: clamp(36px, 4.4vw, 54px); line-height: 1.1; letter-spacing: -0.01em; }
+.page-private h2 { letter-spacing: 0; text-wrap: wrap; }
+.page-private .who-to-call { letter-spacing: -0.01em; }
+.home-bar { padding-block: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; }
+.home-name { display: flex; align-items: center; gap: 12px; }
+.home-name > span { font-family: var(--headings); font-weight: 800; font-size: 24px; padding: 6px 0; }
+.home-name > span > span { font-weight: 600; color: var(--on-evergreen); }
+.home-bar nav { display: flex; flex-wrap: wrap; gap: 0 28px; font-weight: 500; font-size: 17px; }
+.home-bar nav a { color: #fff; padding: 10px 0; text-decoration: none; }
+.home-bar nav a.underlined, .home-bar nav a:hover { text-decoration: underline; }
+.home-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; }
+.home-top h1 { flex: 1 1 480px; }
+.home-top p { flex: 0 1 360px; font-size: 20px; }
+.shutoffs { gap: 32px 24px; }
+.shutoffs h3 { padding: 8px 16px; border-radius: 12px; font-size: 24px; line-height: 1.55; color: #fff; }
+.shutoffs .water { background: #3F6B72; }
+.shutoffs .gas { background: var(--gold); color: var(--text); }
+.shutoffs .electrical { background: #A8322A; }
+.photo { aspect-ratio: 4 / 3; border-radius: 20px; background: #DCEBE8; color: #3A4F45; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+.two-columns thead th:first-child { width: 42%; }
+.two-columns thead th:last-child { width: 58%; }
+.two-columns tbody th { font-weight: 600; }
+.utilities { min-width: 520px; }
+.utilities thead th { width: auto !important; }
+.documents { display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start; }
+.documents > .stack-14 { flex: 1 1 320px; }
+.documents .button { margin-top: 8px; }
+.folders { flex: 999 1 520px; min-width: 0; border-bottom: 1px solid var(--line); }
+.folders a { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; padding: 14px 0; border-top: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.folders a::before { content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='22' fill='none' stroke='%239C4022' stroke-width='2'%3E%3Cpath d='M2 19V3h8l3 3h11v13z'/%3E%3C/svg%3E"); height: 22px; line-height: 0; }
+.folders span { flex: 1 1 200px; }
+.folders span:first-child { font-weight: 600; font-size: 20px; color: var(--link); }
+.folders a:hover span:first-child { color: var(--evergreen); text-decoration: underline; }
+.home-footer { border-top: 1px solid var(--line); }
+.home-footer .wrap { padding-block: 28px 44px; font-size: 16px; }
