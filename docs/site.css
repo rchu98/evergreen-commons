@@ -151,7 +151,8 @@ h3 { font-size: 23px; line-height: 1.25; }
 .main-nav { display: flex; flex-wrap: wrap; gap: 0 28px; font-weight: 600; font-size: 17px; }
 .main-nav a { color: var(--text); padding: 10px 0; text-decoration: none; }
 .main-nav a:hover { color: var(--link); }
-.main-nav a[aria-current] { text-decoration: underline 4px var(--gold); text-underline-offset: 7px; }
+/* Written as separate lines because Safari ignores the one-line version */
+.main-nav a[aria-current] { text-decoration-line: underline; text-decoration-color: var(--gold); text-decoration-thickness: 4px; text-underline-offset: 7px; }
 .bar-end { display: flex; align-items: center; gap: 10px; }
 .search-link { width: 46px; height: 46px; border-radius: 50%; background: var(--sage); display: flex; align-items: center; justify-content: center; }
 .search-link:hover { background: var(--gold); }
