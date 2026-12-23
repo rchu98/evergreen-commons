@@ -1,0 +1,21 @@
+<!--
+title: Search | Evergreen Commons
+description: Find an answer in a few words.
+path: /search/
+scripts: search.js
+-->
+<section class="search-top">
+  <div class="wrap wrap--760 stack-20 pad-64 pad-end-56">
+    <h1>What can we help you find?</h1>
+    <label for="q">Search this site</label>
+    <input id="q" class="field" type="search" autocomplete="off" placeholder="Try trash, pets or breaker">
+  </div>
+</section>
+<section>
+  <div class="wrap wrap--760 stack-16 results">
+    <h2 class="h-26" id="results-heading" aria-live="polite">People often look for</h2>
+    <div id="results">{{firstTopics}}</div>
+    <p class="text-20" id="no-results" hidden>Call us at {{phone}} and we'll help you find it.</p>
+  </div>
+</section>
+<script type="application/json" id="topics">{{topicsJson}}</script>
