@@ -1,0 +1,33 @@
+{
+  "_how_to_use": "Fill in the text between the quotes. Anything left empty shows on the preview as [BRACKETS] and stops the live build. Then run: node build.mjs",
+
+  "phone": "",
+  "email": "",
+  "mailingAddress": "",
+  "washingtonBackupPhone": "",
+  "californiaBackupPhone": "",
+
+  "incomeStandard": "",
+  "rentalHistoryStandard": "",
+  "creditStandard": "",
+  "backgroundCheck": "",
+  "peoplePerHome": "",
+
+  "applicationFee": "",
+  "securityDeposit": "",
+  "petCost": "",
+  "petPolicy": "",
+  "leaseLength": "",
+  "daysToReply": "",
+  "daysToReturnMoveInChecklist": "",
+
+  "acceptReusableScreeningReports (yes or no)": "",
+  "californiaApplications (order or refund)": "",
+  "pageLastChecked": "",
+
+  "repairFormLink": "",
+  "payRentLink": "",
+  "moveInChecklistLink": "",
+  "moveOutChecklistLink": "",
+  "googleSitesPrefix": ""
+}

@@ -1,0 +1,16 @@
+[
+  {"title": "Get an application", "text": "Download and print the form for the state the home is in.", "link": "/apply/", "extraWords": "apply form pdf download rent print"},
+  {"title": "See open homes", "text": "We list them on Zillow and Craigslist only.", "link": "/apply/", "extraWords": "listing available vacancy tour visit zillow craigslist scam"},
+  {"title": "What we look for", "text": "Income, rental history and our other standards.", "link": "/apply/", "extraWords": "criteria credit screening income voucher section 8 fee deposit cost"},
+  {"title": "Pets", "text": "What our pet policy says, and how to ask for one later.", "link": "/apply/", "extraWords": "dog cat animal pet"},
+  {"title": "Open my home page", "text": "Use the code from your move-in email.", "link": "/my-home/", "extraWords": "login sign in code private access account"},
+  {"title": "Trash day", "text": "It is on your home page.", "link": "/my-home/", "extraWords": "garbage recycling bins pickup"},
+  {"title": "Who to call for utilities", "text": "Power, gas, water and trash companies are on your home page.", "link": "/my-home/", "extraWords": "electric electricity power water gas sewer internet provider"},
+  {"title": "Request a repair", "text": "Tell us what is wrong and send photos.", "link": "/repair/", "extraWords": "fix broken leak appliance maintenance dishwasher fridge heater tap toilet drain"},
+  {"title": "Emergency steps", "text": "Gas smell, flooding, sparks, sewage or no heat.", "link": "/emergency/", "extraWords": "emergency gas smell flood water leak fire heat sparks sewage"},
+  {"title": "Pay rent", "text": "Online, or by check.", "link": "/how-do-i/", "extraWords": "payment check online rent due"},
+  {"title": "Reset a tripped breaker", "text": "Push it firmly to off, then on.", "link": "/how-do-i/", "extraWords": "power out electricity panel outlet"},
+  {"title": "Change a furnace filter", "text": "The size is on your home page.", "link": "/how-do-i/", "extraWords": "hvac air heater furnace"},
+  {"title": "Locked out", "text": "Phone us at {{phone}}.", "link": "/how-do-i/", "extraWords": "key lock door lockout"},
+  {"title": "Give notice to move out", "text": "Send it in writing, with your date.", "link": "/how-do-i/", "extraWords": "leave moving out lease end notice"}
+]
